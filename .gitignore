@@ -1,0 +1,34 @@
+# [中文] Python 缓存 / [EN] Python cache / [日本] Python キャッシュ
+__pycache__/
+*.py[cod]
+*$py.class
+
+# [中文] 虚拟环境 / [EN] Virtual env / [日本] 仮想環境
+venv/
+env/
+.venv/
+
+# [中文] 运行时数据（图片、模型、输出，保留占位文件） 
+# [EN] Runtime data (images, models, output) - keep placeholders
+# [日本] 実行時データ（画像、モデル、出力）- プレースホルダ保持
+image_data/*
+!image_data/.gitkeep
+models/*
+!models/.gitkeep
+output_file/*
+!output_file/.gitkeep
+
+# [中文] 打包产物 / [EN] Build artifacts / [日本] ビルド成果物
+dist/
+build/
+*.spec
+*.exe
+
+# [中文] 编辑器 / 系统 / [EN] Editor / OS / [日本] エディタ / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# [中文] 日志 / [EN] Logs / [日本] ログ
+*.log
